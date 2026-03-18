@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u0420\u041F\u041C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041B\u0430\u0431.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{766F371D-7A5A-4D44-AA1C-B61B18F54D98}|\u041B\u0430\u0431.4.csproj|g:\\\u0440\u043F\u043C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043B\u0430\u0431.4\\computerconfigurator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766F371D-7A5A-4D44-AA1C-B61B18F54D98}|\u041B\u0430\u0431.4.csproj|solutionrelative:computerconfigurator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766F371D-7A5A-4D44-AA1C-B61B18F54D98}|\u041B\u0430\u0431.4.csproj|g:\\\u0440\u043F\u043C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043B\u0430\u0431.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766F371D-7A5A-4D44-AA1C-B61B18F54D98}|\u041B\u0430\u0431.4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComputerConfigurator.cs",
+              "DocumentMoniker": "G:\\\u0420\u041F\u041C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041B\u0430\u0431.4\\ComputerConfigurator.cs",
+              "RelativeDocumentMoniker": "ComputerConfigurator.cs",
+              "ToolTip": "G:\\\u0420\u041F\u041C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041B\u0430\u0431.4\\ComputerConfigurator.cs",
+              "RelativeToolTip": "ComputerConfigurator.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAswAIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:31:05.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\\u0420\u041F\u041C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041B\u0430\u0431.4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "G:\\\u0420\u041F\u041C 3\u043A\u0443\u0440\u0441\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041B\u0430\u0431.4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA3wDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:27:37.239Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
